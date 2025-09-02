@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bookly Online Bookstore</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="scripts.js"></script>
+</head>
+<body>
+    
+  <!-- Header & Navigation -->
+  <header id="home">
+    <div class="container nav-flex">
+      <div class="logo">
+        <span class="logo-icon">📚</span> Book Store
+      </div>
+      <div class="search-bar" style="position:relative;">
+  <input type="text" id="searchInput" placeholder="search here..." />
+  <span class="search-icon" id="searchBtn">🔍</span>
+  <div id="searchResults" class="search-results-container"></div>
+</div>
+
+      <div class="nav-icons">
+        <span class="icon" id="heartIcon" role="button" tabindex="0" title="Favorites">🤍</span>
+        <span class="icon" id="profileIcon" role="button" tabindex="0" title="Sign In">👤</span>
+        <span class="icon" id="cartIcon" role="button" tabindex="0" title="Cart">🛒</span>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#featured" class="nav-link">Featured</a></li>
+        <li><a href="#arrivals" class="nav-link">Arrivals</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#blogs" class="nav-link">Blogs</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <!-- Offer Banner -->
+  <section class="offer-banner">
+    <div class="offer-details">
+      <h2>Upto 75% Off</h2>
+      <p>
+        Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Magnam
+        Deserunt Nostrum Accusamus. Nam Alias Sit Necessitatibus, Aliquid Ex
+        Minima At!
+      </p>
+      <a class="btn" href="#">Shop Now</a>
+    </div>
+    <div class="offer-books">
+      <img
+        src="https://images-na.ssl-images-amazon.com/images/I/81eB+7+CkUL.jpg"
+        alt="Book Cover"
+      />
+      <img
+        src="https://images-na.ssl-images-amazon.com/images/I/81af+MCATTL.jpg"
+        alt="Book Cover"
+      />
+      <img
+        src="https://images-na.ssl-images-amazon.com/images/I/71kxa1-0mfL.jpg"
+        alt="Book Cover"
+      />
+    </div>
+  </section>
+
+  <!-- Features Row -->
+  <section class="features-row">
+    <div class="feature">
+      <span class="feature-icon">🚚</span>
+      <h3>Free Shipping</h3>
+      <p>Order Over $100</p>
+    </div>
+    <div class="feature">
+      <span class="feature-icon">🔒</span>
+      <h3>Secure Payment</h3>
+      <p>100 Secure Payment</p>
+    </div>
+    <div class="feature">
+      <span class="feature-icon">⟳</span>
+      <h3>Easy Returns</h3>
+      <p>10 Days Returns</p>
+    </div>
+    <div class="feature">
+      <span class="feature-icon">📞</span>
+      <h3>24/7 Support</h3>
+      <p>Call Us Anytime</p>
+    </div>
+  </section>
+
+  <!-- Featured Books Carousel -->
+  <section class="books-section" id="featured">
+  <h2>Featured Books</h2>
+  <div class="carousel-container">
+    <button class="carousel-arrow" id="featuredPrev">&#9664;</button>
+    <div class="carousel-scroll" id="featuredCarousel"></div>
+    <button class="carousel-arrow" id="featuredNext">&#9654;</button>
+  </div>
+</section>
+
+
+
+  <!-- Subscribe -->
+  <section class="subscribe-section">
+    <h2>Subscribe For Latest Updates</h2>
+    <form>
+      <input type="email" placeholder="enter your email" required />
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- New Arrivals -->
+  <section class="books-section horizontal-scroll" id="arrivals">
+    <h2>New Arrivals</h2>
+    <div class="book-list horizontal-scroll">
+      <div class="book-card">
+        <img
+          src="https://images-na.ssl-images-amazon.com/images/I/81wgcld4wxL.jpg"
+          alt="Atomic Habits"
+          
+        />
+        <h3>Atomic Habits</h3>
+        <p>$16.99 <span class="old-price">$22.99</span></p>
+        <div class="stars">★★★★★</div>
+        <button class="btn">Add To Cart</button>
+      </div>
+      <div class="book-card">
+        <img
+          src="https://images-na.ssl-images-amazon.com/images/I/91HHqVTAJQL.jpg"
+          alt="Harry Potter"
+        />
+        <h3>Harry Potter</h3>
+        <p>$12.99 <span class="old-price">$18.50</span></p>
+        <div class="stars">★★★★☆</div>
+        <button class="btn">Add To Cart</button>
+      </div>
+      <div class="book-card">
+        <img
+          src="https://images-na.ssl-images-amazon.com/images/I/81t2CVWEsUL.jpg"
+          alt="Harry Potter"
+        />
+        <h3>Harry Potter</h3>
+        <p>$14.50 <span class="old-price">$19.99</span></p>
+        <div class="stars">★★★★☆</div>
+        <button class="btn">Add To Cart</button>
+      </div>
+      <div class="book-card">
+        <img
+          src="https://images-na.ssl-images-amazon.com/images/I/81vpsIs58WL.jpg"
+          alt="Love You Forever"
+        />
+        <h3>Love You Forever</h3>
+        <p>$18.00 <span class="old-price">$24.99</span></p>
+        <div class="stars">★★★★★</div>
+        <button class="btn">Add To Cart</button>
+      </div>
+      <div class="book-card">
+        <img
+          src="https://images-na.ssl-images-amazon.com/images/I/81h2gWPTYJL.jpg"
+          alt="Becoming"
+        />
+        <h3>Becoming</h3>
+        <p>$17.99 <span class="old-price">$23.99</span></p>
+        <div class="stars">★★★★★</div>
+        <button class="btn">Add To Cart</button>
+      </div>
+      <div class="book-card">
+        <img
+          src="https://images-na.ssl-images-amazon.com/images/I/71OFqSRFDgL.jpg"
+          alt="FAHRENHEIT"
+        />
+        <h3>FAHRENHEIT</h3>
+        <p>$14.99 <span class="old-price">$19.99</span></p>
+        <div class="stars">★★★★☆</div>
+        <button class="btn">Add To Cart</button>
+      </div>
+      <div class="book-card">
+        <img
+          src="https://images-na.ssl-images-amazon.com/images/I/71aFt4+OTOL.jpg"
+          alt="The Alchemist"
+        />
+        <h3>The Alchemist</h3>
+        <p>$10.99 <span class="old-price">$15.99</span></p>
+        <div class="stars">★★★★★</div>
+        <button class="btn">Add To Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deal Of The Day -->
+  <section class="deal-section">
+    <h3>Deal Of The Day</h3>
+    <h2>Upto 50% Off</h2>
+    <p>
+      Lorem Ipsum Dolor Sit Amet Consectetur, Adipisicing Elit. Unde
+      Perspiciatis In Atque Dolore Tempora Quaerat At Fuga Dolorum Natus Velit.
+    </p>
+    <a class="btn" href="#">Shop Now</a>
+    <div class="deal-books">
+      <img
+        src="https://images-na.ssl-images-amazon.com/images/I/91bYsX41DVL.jpg"
+        alt="Deal Book"
+      />
+      <img
+        src="https://images-na.ssl-images-amazon.com/images/I/81iqZ2HHD-L.jpg"
+        alt="Deal Book"
+      />
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews-section" id="reviews">
+    <h2>Client's Reviews</h2>
+    <div class="review-card">
+      <img
+        src="https://randomuser.me/api/portraits/men/85.jpg"
+        alt="Reviewer"
+        class="review-pic"
+      />
+      <h3>John Deo</h3>
+      <p>
+        Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing Elit. Aspernatur
+        Nihil Ipsa Placeat. Aperiam At Sint, Eos Ex Similique Facere Hic.
+      </p>
+      <div class="stars">★★★★☆</div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section class="blog-section" id="blogs">
+    <h2>Our Blogs</h2>
+    <div class="blog-card">
+      <img
+        src="https://images.unsplash.com/photo-1512820790803-83ca734da794"
+        alt="Blog"
+      />
+      <h3>Blog Title Goes Here</h3>
+      <p>Lorem Ipsum Dolor Sit Amet, Adipisicing Elit. Optio, Odio.</p>
+      <button class="btn">Read More</button>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-cols">
+      <div>
+        <h4>Our Locations</h4>
+        <ul>
+          <li>India</li>
+          <li>USA</li>
+          <li>Russia</li>
+          <li>France</li>
+          <li>Japan</li>
+          <li>Africa</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li>Home</li>
+          <li>Featured</li>
+          <li>Arrivals</li>
+          <li>Reviews</li>
+          <li>Blogs</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Extra Links</h4>
+        <ul>
+          <li>Account Info</li>
+          <li>Ordered Items</li>
+          <li>Privacy Policy</li>
+          <li>Payment Method</li>
+          <li>Our Services</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul>
+          <li>+123-456-7890</li>
+          <li>+111-222-3333</li>
+          <li>bookstore@Gmail.Com</li>
+        </ul>
+        <div class="footer-map">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Equirectangular_projection_SW.jpg/600px-Equirectangular_projection_SW.jpg"
+            alt="World Map"
+          />
+        </div>
+        <div class="footer-icons">
+          <span>🌐</span>
+          <span>💼</span>
+          <span>📌</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      Created By <span class="designer">Mr. Web Designer</span> | All Rights Reserved!
+    </div>
+  </footer>
+
+  <!-- Sign-in Modal (show with JS) -->
+  <!-- Sign In Modal -->
+<div class="modal" id="signinModal">
+  <div class="modal-content signin-modal-content">
+    <span class="close-btn" id="closeSignInModal">&times;</span>
+    <h2>SIGN IN</h2>
+    <form id="loginForm">
+      <label>Username</label>
+      <input type="text" id="loginUsername" placeholder="enter your username" required />
+      <label>Password</label>
+      <input type="password" id="loginPassword" placeholder="enter your password" required />
+      <div style="display:flex;align-items:center; gap:8px; margin:10px 0 18px 0;">
+        <input type="checkbox" id="rememberMe" />
+        <label for="rememberMe">Remember Me</label>
+      </div>
+      <button type="submit" class="btn signin-btn">Sign In</button>
+      <div style="margin-bottom:0.7rem;font-size:.97rem;">
+        Forget Password ? <a href="#" style="color:#169b56">Click Here</a>
+      </div>
+      <div class="modal-links" style="font-size:.97rem;">
+        Don't Have An Account ? <a href="#" id="openCreateAccount" style="color:#169b56">Create One</a>
+      </div>
+      <div id="loginMsg" style="color:red;text-align:center;margin-top:10px;"></div>
+    </form>
+  </div>
+</div>
+
+<!-- Create Account Modal -->
+<div class="modal" id="createAccountModal">
+  <div class="modal-content signin-modal-content">
+    <span class="close-btn" id="closeCreateModal">&times;</span>
+    <h2>Create Account</h2>
+    <form id="createAccountForm">
+      <label>Username</label>
+      <input type="text" id="newUsername" placeholder="enter your username" required />
+      <label>Email</label>
+      <input type="email" id="newEmail" placeholder="enter your email" required />
+      <label>Password</label>
+      <input type="password" id="newPassword" placeholder="enter your password" required />
+      <button type="submit" class="btn signin-btn">Create Account</button>
+      <div id="createAccountMsg" style="color:green;text-align:center;margin-top:10px;"></div>
+    </form>
+  </div>
+</div>
+
+  <!-- Add this inside <body> -->
+<div class="modal" id="bookDetailModal">
+  <div class="modal-content book-detail-content">
+    <span class="close-btn" id="closeBookDetailModal">&times;</span>
+    <img id="detailBookImage" src="" alt="Book Image" />
+    <h2 id="detailBookTitle"></h2>
+    <p id="detailBookPrice"></p>
+    <p id="detailBookOldPrice" class="old-price"></p>
+    <button class="btn" id="detailAddToCartBtn">Add To Cart</button>
+    <button class="heart-toggle" id="detailHeartToggle">♡</button>
+  </div>
+</div>
+
+</body>
+</html>
